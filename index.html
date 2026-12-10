@@ -14,6 +14,13 @@
 <section class="panel"><h2>Selected component</h2><div class="detail" id="detail"><strong>No component selected</strong><br>Tap a component in the 3D model or choose one from the parts list.</div><div class="actions"><button class="primary" id="removeBtn">Remove part</button><button id="installBtn">Install part</button></div></section>
 <section class="panel parts-panel"><h2>Parts explorer <span style="color:var(--muted);font-weight:400">· 8 components</span></h2><input class="search" id="search" placeholder="Search components…"><div class="partlist" id="partList"></div></section>
 <section class="panel"><h2>Repair guide</h2><div class="steps" id="steps"></div></section></aside></div><div class="footer">ElectroExplorer V10 · Demonstration model · Generic smartphone layout; not a manufacturer-specific service manual.</div></div><div class="toast" id="toast"></div>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+  }
+}
+</script>
 <script type="module">
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js';
 import { OrbitControls } from 'https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js';
